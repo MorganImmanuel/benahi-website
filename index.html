@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172536">
+  <meta name="description" content="BENAHI adalah aplikasi pelaporan dan pemantauan kerusakan fasilitas kampus. Lapor, pantau, beres.">
+  <title>BENAHI — Lapor, Pantau, Beres.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="BENAHI beranda">
+        <img src="assets/benahi-logo.webp" alt="Logo BENAHI">
+        <span>BENAHI</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#tentang">Tentang</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a class="nav-download" href="#unduh">Download Aplikasi <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> INFRAREPORT · SDG 9</div>
+          <h1>Fasilitas kampus<br>bermasalah? <span>Benahi.</span></h1>
+          <p class="hero-desc">Satu tempat untuk melaporkan kerusakan fasilitas kampus dan memantau proses perbaikannya. Biar masalah kecil nggak jadi urusan berkepanjangan.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#unduh">Download for Android <span>↓</span></a>
+            <a class="button button-ghost" href="#tentang">Kenali BENAHI <span>↘</span></a>
+          </div>
+          <div class="hero-note"><span class="note-check">✓</span> Pelaporan lebih mudah, tindak lanjut lebih terpantau.</div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+          <div class="hero-image-wrap">
+            <img src="assets/mahasiswa-showcase.webp" alt="Pratinjau tampilan aplikasi BENAHI untuk mahasiswa">
+          </div>
+          <div class="floating-card floating-report">
+            <span class="floating-icon orange">⌁</span>
+            <span><b>Laporan terkirim</b><small>Kerusakan fasilitas kampus</small></span>
+            <i>✓</i>
+          </div>
+          <div class="floating-card floating-status">
+            <span class="status-pulse"></span><span><b>Status dipantau</b><small>Menunggu · Diproses · Selesai</small></span>
+          </div>
+          <div class="hero-spark spark-one">✳</div><div class="hero-spark spark-two">✦</div>
+        </div>
+      </div>
+      <div class="container hero-bottom">
+        <span>DIRANCANG UNTUK LINGKUNGAN KAMPUS</span>
+        <div class="hero-bottom-line"></div>
+        <span>ANDROID APPLICATION</span>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="tentang">
+      <div class="container intro-grid">
+        <div>
+          <div class="section-kicker">KENALAN DENGAN BENAHI</div>
+          <h2>Kampus nyaman<br>dimulai dari <span>peduli.</span></h2>
+        </div>
+        <div class="intro-text">
+          <p><strong>BENAHI (InfraReport)</strong> adalah aplikasi Android untuk membantu mahasiswa melaporkan kerusakan fasilitas dan infrastruktur di lingkungan kampus.</p>
+          <p>Admin kampus dapat melihat laporan yang masuk, memperbarui status penanganan, dan memberikan catatan tindak lanjut. Semua informasi tersimpan secara online agar prosesnya lebih mudah dipantau.</p>
+          <div class="tagline">“Lapor, pantau, beres.”</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section-pad" id="fitur">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker">YANG BISA KAMU LAKUKAN</div><h2>Pelaporan yang <span>lebih tertata.</span></h2></div>
+          <p>Dari menemukan kerusakan sampai mengetahui tindak lanjutnya, semua dalam satu alur.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon icon-orange">＋</div><span class="feature-number">01</span>
+            <h3>Buat Laporan</h3><p>Laporkan fasilitas yang rusak dengan judul, kategori, lokasi, deskripsi, dan foto pendukung.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-cyan">◷</div><span class="feature-number">02</span>
+            <h3>Pantau Status</h3><p>Ketahui perkembangan laporan melalui status Menunggu, Diproses, hingga Selesai.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-teal">▤</div><span class="feature-number">03</span>
+            <h3>Kelola Laporan</h3><p>Admin dapat meninjau laporan, memperbarui status, dan menambahkan catatan tindak lanjut.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-navy">⌂</div><span class="feature-number">04</span>
+            <h3>Terpusat Online</h3><p>Data akun dan laporan tersimpan secara online sehingga informasi tidak tercecer di banyak tempat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase section-pad">
+      <div class="container">
+        <div class="section-heading showcase-heading">
+          <div><div class="section-kicker">TAMPILAN APLIKASI</div><h2>Dirancang agar <span>mudah digunakan.</span></h2></div>
+          <p>Antarmuka yang sederhana untuk mahasiswa maupun pengelola fasilitas kampus.</p>
+        </div>
+        <div class="showcase-grid">
+          <figure class="showcase-main">
+            <img src="assets/mahasiswa-showcase.webp" alt="Tampilan aplikasi BENAHI untuk mahasiswa">
+            <figcaption><b>Area Mahasiswa</b><span>Buat dan pantau laporan fasilitas.</span></figcaption>
+          </figure>
+          <div class="showcase-side">
+            <figure>
+              <img src="assets/admin-showcase.webp" alt="Tampilan dashboard admin BENAHI">
+              <figcaption><b>Area Admin</b><span>Kelola laporan dan tindak lanjut.</span></figcaption>
+            </figure>
+            <figure>
+              <img src="assets/campus-showcase.webp" alt="Elemen visual dan informasi BENAHI">
+              <figcaption><b>Identitas BENAHI</b><span>Peduli infrastruktur kampus.</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow section-pad" id="cara-kerja">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker">ALUR SEDERHANA</div><h2>Dari laporan ke <span>penanganan.</span></h2></div>
+          <p>Setiap laporan memiliki alur yang jelas agar pelapor bisa mengikuti perkembangannya.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><div class="step-top"><span>01</span><i>↗</i></div><h3>Laporkan</h3><p>Mahasiswa mengisi detail kerusakan dan menambahkan foto.</p></div>
+          <div class="step-connector"></div>
+          <div class="step"><div class="step-top"><span>02</span><i>◷</i></div><h3>Ditinjau</h3><p>Admin melihat laporan yang masuk dan memulai tindak lanjut.</p></div>
+          <div class="step-connector"></div>
+          <div class="step"><div class="step-top"><span>03</span><i>✓</i></div><h3>Dipantau</h3><p>Pelapor dapat memantau perubahan status laporan.</p></div>
+        </div>
+        <div class="status-legend">
+          <span class="status waiting"><i></i> Menunggu</span>
+          <span class="status progress"><i></i> Diproses</span>
+          <span class="status done"><i></i> Selesai</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="download-section section-pad" id="unduh">
+      <div class="container download-panel">
+        <div class="download-decoration">B</div>
+        <div class="download-copy">
+          <div class="section-kicker">SEGERA HADIR DI ANDROID</div>
+          <h2>Yuk, mulai peduli<br>dengan <span>fasilitas kampus.</span></h2>
+          <p>BENAHI sedang dipersiapkan. File aplikasi Android akan tersedia setelah proses pengembangan dan pengujian selesai.</p>
+          <button class="button button-download" id="downloadButton" type="button">Download for Android <span>↓</span></button>
+          <div class="download-hint" id="downloadHint" role="status">APK belum tersedia. Nantikan pembaruan berikutnya.</div>
+        </div>
+        <div class="download-art">
+          <div class="phone-frame"><div class="phone-camera"></div><img src="assets/login-showcase.webp" alt="Pratinjau aplikasi BENAHI"></div>
+          <div class="download-bubble">Lapor, pantau, beres. <span>✦</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#beranda"><img src="assets/benahi-logo.webp" alt=""><span>BENAHI</span></a>
+      <p>Inisiatif kecil untuk lingkungan kampus yang lebih baik.</p>
+      <a href="#beranda" class="back-top">Kembali ke atas ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> BENAHI · InfraReport</span><span>SDG 9 — Industry, Innovation and Infrastructure</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
